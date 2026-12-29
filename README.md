@@ -76,4 +76,3 @@ CDEK/
 
 * **Интернет-магазины и интеграции:** [cdek-ecommerce.ru](https://cdek-ecommerce.ru)
 * **Логистика для маркетплейсов:** [cdek-marketplace.ru](https://cdek-marketplace.ru)
-* **Официальный сайт СДЭК:** [cdek.ru](https://www.cdek.ru)
